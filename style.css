@@ -1,0 +1,17 @@
+:root{--ink:#1d1d1b;--sub:#5b5b57;--line:#e4e1da;--bg:#faf8f4;--accent:#1f4e45}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Hiragino Sans","Noto Sans JP","Yu Gothic UI",sans-serif;line-height:1.85;font-size:16px}
+.wrap{max-width:720px;margin:0 auto;padding:40px 22px 64px}
+header{display:flex;justify-content:space-between;align-items:baseline;border-bottom:1px solid var(--line);padding-bottom:14px;margin-bottom:40px}
+.logo{font-weight:700;letter-spacing:.14em;font-size:15px;color:var(--ink);text-decoration:none}
+nav a{color:var(--sub);font-size:13px;text-decoration:none;margin-left:16px}
+h1{font-size:26px;line-height:1.5;margin:0 0 18px;font-weight:700}
+h2{font-size:17px;margin:44px 0 12px;padding-left:10px;border-left:3px solid var(--accent)}
+p{margin:0 0 14px}.lead{color:var(--sub)}
+ul{padding-left:1.2em;margin:0 0 14px}li{margin:4px 0}
+.box{background:#fff;border:1px solid var(--line);border-radius:8px;padding:18px 20px}
+table{width:100%;border-collapse:collapse;font-size:15px;background:#fff}
+th,td{border:1px solid var(--line);padding:11px 12px;text-align:left;vertical-align:top}
+th{width:32%;background:#f3f0ea;font-weight:600}
+a{color:var(--accent)}
+footer{margin-top:56px;border-top:1px solid var(--line);padding-top:16px;color:var(--sub);font-size:13px}
